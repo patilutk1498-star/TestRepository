@@ -1,0 +1,7 @@
+<template>
+    Parent To Child
+    <lightning-input variant="label-hidden" value={message} onchange={handleOnChange}></lightning-input>
+    <lightning-button variant="brand" label="Imperative" onclick={setChildProperty}></lightning-button>
+    <c-child-to-parent message-to-child={message} imperative-property="default" oneventname={handleMessage}></c-child-to-parent>
+    </br></br>Message From Child: {messageFromChild}
+</template>
